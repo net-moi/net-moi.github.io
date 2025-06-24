@@ -1,7 +1,7 @@
 # _config.yml
 title: "Moeiini 'Moi' Reilly"
 description: "PhD Student in Human-Centered Computing | Bridging Worlds Through Technology"
-url: "https://moeiini.github.io"
+url: "https://netmoi.github.io"
 baseurl: ""
 
 # Build settings
@@ -24,9 +24,10 @@ author:
 # Social links
 social:
   email: "moi@gatech.edu"
-  linkedin: "your-linkedin-username"
-  github: "your-github-username"
-  scholar: "your-google-scholar-id"
+  linkedin: "https://www.linkedin.com/in/moireilly/"
+  github: "https://github.com/net-moi"
+  mastodon: "infosec.exchange/@moi"
+ # scholar: "your-google-scholar-id"
 
 # Navigation
 navigation:
