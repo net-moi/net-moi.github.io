@@ -1,0 +1,130 @@
+---
+layout: default
+---
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-container">
+        <div class="hero-content">
+            <h1>Bridging Worlds Through Technology</h1>
+            <p class="hero-subtitle">PhD Student in Human-Centered Computing</p>
+            <p class="hero-description">
+                Passionate about the intersection of national security, education, and indigenous knowledge systems. 
+                I work to develop culturally responsive STEM education and build sustainable technological infrastructure 
+                that honors Pasefika heritage while advancing critical security research.
+            </p>
+            <a href="#research" class="cta-button">Explore My Research</a>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-elements">
+                <div class="floating-element"></div>
+                <div class="floating-element"></div>
+                <div class="floating-element"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section fade-in">
+    <h2 class="section-title">Fa'a Samoa & Academic Excellence</h2>
+    <div class="interactive-section">
+        <p style="font-size: 1.2rem; text-align: center; line-height: 1.8; margin-bottom: 2rem;">
+            My research bridges the wisdom of my Samoan and Native Hawaiian heritage with cutting-edge 
+            computational research. Currently pursuing a PhD in Human-Centered Computing at Georgia Tech, 
+            I focus on cybersecurity, critical infrastructure, and culturally responsive education.
+        </p>
+        
+        <div class="stats-grid">
+            {% for stat in site.stats %}
+            <div class="stat-item">
+                <span class="stat-number">{{ stat.number }}</span>
+                <span class="stat-label">{{ stat.label }}</span>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Research Section -->
+<section id="research" class="section fade-in">
+    <h2 class="section-title">Research & Innovation</h2>
+    <div class="research-grid">
+        {% for area in site.research_areas %}
+        <div class="research-card">
+            <h3>{{ area.title }}</h3>
+            <p>{{ area.description }}</p>
+            <div>
+                {% for tag in area.tags %}
+                <span class="tag">{{ tag }}</span>
+                {% endfor %}
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+
+<!-- Education Timeline -->
+<section id="education" class="section fade-in">
+    <h2 class="section-title">Educational Journey</h2>
+    <div class="timeline">
+        {% for edu in site.education %}
+        <div class="timeline-item">
+            <div class="timeline-content">
+                <div class="timeline-year">{{ edu.year }}</div>
+                <div class="timeline-title">{{ edu.degree }}</div>
+                <p>{{ edu.institution }}
+                {% if edu.advisor %}<br>Advisor: {{ edu.advisor }}{% endif %}
+                {% if edu.specialization %}<br>{{ edu.specialization }}{% endif %}
+                {% if edu.gpa %}<br>GPA: {{ edu.gpa }}{% endif %}
+                </p>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+
+<!-- Publications Section -->
+<section id="publications" class="section fade-in">
+    <h2 class="section-title">Publications & Impact</h2>
+    <div class="interactive-section">
+        {% for pub in site.publications %}
+        <div class="research-card" style="margin-bottom: 2rem;">
+            <h3>Recent Publications</h3>
+            <p><strong>{{ pub.title }}</strong></p>
+            <p><em>{{ pub.authors }}</em></p>
+            <p>{{ pub.venue }}, {{ pub.year }}</p>
+            <div>
+                {% for tag in pub.tags %}
+                <span class="tag">{{ tag }}</span>
+                {% endfor %}
+            </div>
+        </div>
+        {% endfor %}
+        
+        <div class="research-card">
+            <h3>Recent Speaking Engagements</h3>
+            <ul style="line-height: 2; margin-top: 1rem;">
+                {% for talk in site.talks %}
+                <li><strong>{{ talk.venue }} {{ talk.year }}:</strong> "{{ talk.title }}"</li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact-section fade-in">
+    <h2>Let's Collaborate</h2>
+    <p>Interested in bridging traditional knowledge with modern technology? Let's connect and explore opportunities for meaningful collaboration.</p>
+    <div class="contact-links">
+        <a href="mailto:{{ site.author.email }}" class="contact-link">Email Me</a>
+        <a href="{{ site.author.website }}" class="contact-link">Visit Website</a>
+        {% if site.social.linkedin %}
+        <a href="https://linkedin.com/in/{{ site.social.linkedin }}" class="contact-link">LinkedIn</a>
+        {% endif %}
+        {% if site.social.scholar %}
+        <a href="https://scholar.google.com/citations?user={{ site.social.scholar }}" class="contact-link">Google Scholar</a>
+        {% endif %}
+    </div>
+</section>
