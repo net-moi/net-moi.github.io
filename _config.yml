@@ -1,0 +1,125 @@
+# _config.yml
+title: "Moeiini 'Moi' Reilly"
+description: "PhD Student in Human-Centered Computing | Bridging Worlds Through Technology"
+url: "https://yourusername.github.io"
+baseurl: ""
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Author information
+author:
+  name: "Moeiini 'Moi' Reilly"
+  email: "moi@gatech.edu"
+  bio: "PhD Student in Human-Centered Computing at Georgia Tech, passionate about cybersecurity, education, and indigenous knowledge systems."
+  location: "Atlanta, GA"
+  website: "https://moireilly.com"
+
+# Social links
+social:
+  email: "moi@gatech.edu"
+  linkedin: "your-linkedin-username"
+  github: "your-github-username"
+  scholar: "your-google-scholar-id"
+
+# Navigation
+navigation:
+  - title: "About"
+    url: "#about"
+  - title: "Research" 
+    url: "#research"
+  - title: "Education"
+    url: "#education"
+  - title: "Publications"
+    url: "#publications"
+  - title: "Contact"
+    url: "#contact"
+
+# Research areas
+research_areas:
+  - title: "Cybersecurity & Critical Infrastructure"
+    description: "Developing robust security frameworks for interconnected computing systems, with applications in agriculture, conservation, and national security contexts."
+    tags: ["Information Assurance", "DoD Networks", "Risk Management"]
+  
+  - title: "STEM Education & Identity Development"
+    description: "Investigating how cultural identity influences STEM/STEAM learning, particularly for underrepresented communities in technology fields."
+    tags: ["Computing Education", "Cultural Responsiveness", "Workforce Development"]
+  
+  - title: "Human-Centered Computing"
+    description: "Applying human-centered design principles to create inclusive technological solutions that bridge traditional knowledge systems with modern computing."
+    tags: ["HCI", "Indigenous Knowledge", "Community Partnerships"]
+
+# Education timeline
+education:
+  - year: "Expected 2030"
+    degree: "Ph.D. in Human-Centered Computing"
+    institution: "Georgia Institute of Technology, Atlanta, GA"
+    advisor: "Dr. Josiah Hester"
+    
+  - year: "2020"
+    degree: "M.S. in Information Technology"
+    institution: "Middle Georgia State University, Warner Robins, GA"
+    specialization: "Critical Infrastructure Management"
+    gpa: "4.0/4.0"
+    
+  - year: "2019"
+    degree: "B.S. in Information Technology"
+    institution: "Middle Georgia State University, Macon, GA"
+    
+  - year: "2015-2016"
+    degree: "A.A.S. Degrees"
+    institution: "Central Georgia Technical College, Macon, GA"
+    specialization: "Information Technology & Electronics Technology"
+
+# Statistics
+stats:
+  - number: "5+"
+    label: "Years Research Experience"
+  - number: "8"
+    label: "Student Mentees"
+  - number: "$100K+"
+    label: "Research Funding"
+  - number: "15+"
+    label: "Awards & Honors"
+
+# Publications
+publications:
+  - title: "Bridging the Generation Gap: Workforce Development through STEM Outreach and Mentorship"
+    authors: "Moeiini Reilly, Joshua Allison, Kacey Bedingfield, Megan Shuttlesworth, and Samuel Sutter"
+    venue: "Colloquium for Information System Security Education"
+    year: 2023
+    type: "poster"
+    tags: ["STEM Education", "Workforce Development", "Mentorship"]
+
+# Speaking engagements
+talks:
+  - title: "Bridging the Generation Gap: Workforce Development through STEM Outreach"
+    venue: "BlueTeamCon"
+    year: 2024
+    type: "speaker"
+    
+  - title: "Native Voices at Georgia Tech"
+    venue: "Georgia Institute of Technology"
+    year: 2024
+    type: "panelist"
+    
+  - title: "Intervention in Underserved Communities"
+    venue: "Colloquium for Information System Security Education"
+    year: 2023
+    type: "panel_host"
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
