@@ -7,7 +7,7 @@ baseurl: ""
 # Build settings
 markdown: kramdown
 highlighter: rouge
-theme: minima
+#theme: minima
 plugins:
   - jekyll-feed
   - jekyll-sitemap
@@ -24,8 +24,8 @@ author:
 # Social links
 social:
   email: "moi@gatech.edu"
-  linkedin: "https://www.linkedin.com/in/moireilly/"
-  github: "https://github.com/net-moi"
+  linkedin: "moireilly"
+  github: "net-moi"
   mastodon: "infosec.exchange/@moi"
  # scholar: "your-google-scholar-id"
 
