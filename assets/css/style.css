@@ -261,3 +261,37 @@ h2:first-of-type { margin-top: 32px; }
   .cs-facts, .cs-grid2, .cs-quotes, .cs-persona { grid-template-columns: 1fr; }
   .cs-grid4 { grid-template-columns: 1fr 1fr; }
 }
+
+/* ---------- Case study: contained figures, step chips, section kickers ---------- */
+.cs-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 28px; }
+.cs-jump a {
+  font-size: 0.82rem; border: 1px solid var(--border); padding: 5px 13px; border-radius: 999px;
+  color: var(--text) !important; text-decoration: none !important; background: var(--bg);
+}
+.cs-jump a:hover { border-color: var(--accent); color: var(--accent) !important; }
+.cs-kicker {
+  font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted);
+  font-weight: 600; margin: 56px 0 0 !important;
+}
+.cs-body .cs-kicker + h2 { margin-top: 4px; padding-top: 0; border-top: none; }
+.cs-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  padding: 20px; margin: 26px 0;
+}
+.cs-card.cs-wide { max-width: 900px; margin-left: auto; margin-right: auto; }
+.cs-card figure { margin: 0; }
+.cs-body .cs-card figure img, .cs-card img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 6px; background: #fff; }
+.cs-body .cs-card figcaption, .cs-cap { font-size: 0.86rem; color: var(--text-muted); line-height: 1.55; margin: 12px 4px 0; max-width: none; }
+.cs-body .cs-card .cs-cap { margin-top: 14px; font-size: 0.86rem; line-height: 1.55; }
+.cs-zoom { display: block; cursor: zoom-in; }
+.cs-steps { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.cs-steps figure { margin: 0; }
+.cs-step {
+  display: inline-block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600;
+  color: #fff; background: var(--accent); padding: 3px 10px; border-radius: 999px; margin-bottom: 8px;
+}
+.cs-card .cs-persona { margin: 0; }
+.cs-card .cs-embed { border-radius: 6px; }
+@media (max-width: 760px) { .cs-steps { grid-template-columns: 1fr; } }
+.cs-steps { align-items: start; }
+.cs-card.cs-gif { max-width: 720px; }
