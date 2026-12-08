@@ -43,6 +43,7 @@
     <div class="glance-pills">
       <a class="emph" href="https://www.figma.com/proto/E5uvd4iTb3xjBtdBQ6bpBP/Full-Figma-0-Design--Copy-?page-id=0%3A1&amp;node-id=4033-4654&amp;starting-point-node-id=4033%3A4654&amp;scaling=min-zoom" target="_blank" rel="noopener">Open the Figma prototype</a>
       <a href="#final">Watch the walkthrough</a>
+      <a href="https://docs.google.com/presentation/d/1mSz7QbFQ-ictS48-wxR0OxevVFEStpvh-7gXWpgSW98/edit?usp=sharing" target="_blank" rel="noopener">Team presentation slides</a>
       <a href="https://www.figma.com/proto/4pDbtlfx5TLGc4MhVM8cNQ/Full-Figma-0-Design?node-id=2250-508&amp;t=gZOqJcaahljsVCKS-1&amp;starting-point-node-id=2250%3A508" target="_blank" rel="noopener">Team prototype (all five features)</a>
     </div>
 
@@ -82,7 +83,24 @@
     <h3>Contextual inquiry</h3>
     <p>Our team's discovery phase started with exploring Socrative's existing features and interviewing college students about Socrative and other quiz tools (Kahoot, Quizlet Live, Anki), including what happens when they get a question wrong. We pooled what we heard, plus TA input, into one shared affinity diagram. For component skills, the limitations we named were limited guidance after incorrect answers and no skill breakdown for complex problems.</p>
     <p>My own contextual inquiry came once there was a prototype to react to: a think-aloud session on the team's integrated Figma prototype (see section e), where I watched a participant work through all five features while talking aloud.</p>
-    <h3>Affinity diagram: key findings</h3>
+    <h3>Affinity diagramming: how we made sense of the research</h3>
+    <p>After the interviews and early user studies, each of us posted individual responses to a shared board, one sticky note per observation, and then clustered them as a team. The clusters mapped onto our four feature areas (inequalities, prior knowledge, component skills and motivation). Reading across the clusters gave us four shared themes: <b>limited learning support</b>, <b>surface-level learning</b>, <b>motivation</b> and <b>accessibility</b>. We used the same clusters to name Socrative's limitations for each feature, which kept five separate designs anchored to one body of evidence and one persona.</p>
+    <div class="cs-card cs-wide">
+      <figure><a href="assets/img/edutech/affinity-board.png" target="_blank" rel="noopener" class="cs-zoom"><img src="assets/img/edutech/affinity-board.png" alt="Team affinity board of individual responses, with sticky notes grouped under Inequalities, Prior Knowledge, Component Skills and Motivation" loading="lazy"></a>
+      <figcaption>Our affinity board of individual responses, grouped by feature area. The Component Skills cluster (left, center) holds the notes my feature is built on. Click to enlarge.</figcaption></figure>
+    </div>
+    <p>The component-skills cluster is where my design started. Participants said they <q>would rely on external tools like YouTube or AI for help</q>, that <q>the math problem was too hard</q>, that they <q>didn't remember the formula</q> or were <q>not sure which formula to use</q>, and that they <q>didn't understand what they got wrong</q>. Others described the quiz as <q>feels like trivia, rather than learning something</q> and <q>guessing rather than thinking</q>. The notes from prototype feedback below them were just as useful: a visualizer (graphic) <q>helps with practice/memorization</q>, people liked <q>instant gratification</q>, and the feature would be <q>better if [it] breaks the problem into smaller components</q>.</p>
+    <h3>From affinity clusters to design decisions</h3>
+    <table>
+      <tr><th>What the affinity board showed</th><th>What it meant for the Sandbox</th></tr>
+      <tr><td>Students <q>didn't understand what they got wrong</q> and were <q>not sure which formula to use</q>.</td><td>Split the question into three pieces on a map, so a student can see which part they are unsure about.</td></tr>
+      <tr><td><q>Guessing rather than thinking</q>; <q>feels like trivia</q>.</td><td>Make students predict before they test, and write a short reflection afterwards.</td></tr>
+      <tr><td>Students look to YouTube or AI when stuck.</td><td>Offer a way to explore the problem inside Socrative, without leaving the quiz.</td></tr>
+      <tr><td>A graphic helps with practice and memorization; <q>instant gratification</q>.</td><td>A live graph that redraws the moment the slider moves.</td></tr>
+      <tr><td>Better if the problem is broken into smaller components.</td><td>One piece per experiment, with a mini-map that bridges back to the whole problem.</td></tr>
+      <tr><td>Worry about how competition affects motivation.</td><td>No points or rankings; peer discussion for relatedness instead.</td></tr>
+    </table>
+    <h3>Affinity diagram: key findings by theme</h3>
     <div class="cs-quotes">
       <div><h4>Limited learning support</h4><p>&ldquo;Didn't understand what they got wrong.&rdquo;</p><p>&ldquo;They were not sure which formula to use.&rdquo;</p><p class="note">My feature starts here.</p></div>
       <div><h4>Surface-level learning</h4><p>&ldquo;Feels like trivia, rather than learning something.&rdquo;</p><p>&ldquo;Guessing rather than thinking.&rdquo;</p><p class="note">And here.</p></div>
@@ -173,6 +191,13 @@
     <h3>Try it yourself</h3>
     <div class="cs-card cs-wide"><div class="cs-embed"><iframe src="https://embed.figma.com/proto/E5uvd4iTb3xjBtdBQ6bpBP/Full-Figma-0-Design--Copy-?page-id=0%3A1&amp;node-id=4033-4654&amp;starting-point-node-id=4033%3A4654&amp;scaling=min-zoom&amp;embed-host=share" title="Inquiry Sandbox Figma prototype" allowfullscreen></iframe></div></div>
     <p><a href="https://www.figma.com/proto/E5uvd4iTb3xjBtdBQ6bpBP/Full-Figma-0-Design--Copy-?page-id=0%3A1&amp;node-id=4033-4654&amp;starting-point-node-id=4033%3A4654&amp;scaling=min-zoom" target="_blank" rel="noopener">Open the prototype in a new tab</a>. Start on the launch page and choose <b>Inquiry Sandbox</b>, or open <b>Component Quiz</b> and then <b>Explore in the Inquiry Sandbox</b>. The <a href="https://www.figma.com/proto/4pDbtlfx5TLGc4MhVM8cNQ/Full-Figma-0-Design?node-id=2250-508&amp;t=gZOqJcaahljsVCKS-1&amp;starting-point-node-id=2250%3A508" target="_blank" rel="noopener">team's collective prototype</a> shows all five features together.</p>
+
+    <h3>Team presentation</h3>
+    <p>Our final presentation walks through the design process, the affinity diagram, each of the five features and the integrated prototype.</p>
+    <div class="cs-card cs-wide">
+      <div class="cs-embed video"><iframe src="https://docs.google.com/presentation/d/1mSz7QbFQ-ictS48-wxR0OxevVFEStpvh-7gXWpgSW98/embed?start=false&amp;loop=false&amp;delayms=5000" title="Team 22 final presentation slides" allowfullscreen></iframe></div>
+      <p class="cs-cap">Team 22 final presentation (Google Slides). <a href="https://docs.google.com/presentation/d/1mSz7QbFQ-ictS48-wxR0OxevVFEStpvh-7gXWpgSW98/edit?usp=sharing" target="_blank" rel="noopener">Open in a new tab</a>.</p>
+    </div>
 
     <h3>Reflection</h3>
     <p>Both component-skills features are constructivist: they assume students <i>build</i> understanding instead of receiving it. The Guided Skill Builder scaffolds a stuck student in Vygotsky's zone of proximal development; the Sandbox lets them discover through Dewey's cycle of doing and reflecting and Piaget's prediction and conflict. I had never used Socrative, but I carried a largely positive memory of Socratic discussion in high school, and the Sandbox reflects it by asking students to predict and explain before telling them anything. I valued the assignment's purpose: pick a real application, assess what it can do, then target specific features that improve it. That mirrors real work for designers, technologists and educators.</p>
