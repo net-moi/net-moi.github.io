@@ -46,17 +46,22 @@
       <a href="https://www.figma.com/proto/4pDbtlfx5TLGc4MhVM8cNQ/Full-Figma-0-Design?node-id=2250-508&amp;t=gZOqJcaahljsVCKS-1&amp;starting-point-node-id=2250%3A508" target="_blank" rel="noopener">Team prototype (all five features)</a>
     </div>
 
-    <figure>
-      <img src="assets/img/edutech/map.png" alt="Inquiry Sandbox map screen splitting a differential equation into three pieces">
-      <figcaption>The Sandbox map: one quiz question split into the three pieces a student can test.</figcaption>
-    </figure>
+    <nav class="cs-jump" aria-label="Case study sections">
+      <a href="#background">a &middot; Background</a><a href="#research">b &middot; Research</a><a href="#inspirations">c &middot; Inspirations</a><a href="#prototyping">d &middot; Prototyping</a><a href="#final">e &middot; Testing &amp; final</a>
+    </nav>
 
+    <div class="cs-card cs-wide">
+      <figure><a href="assets/img/edutech/map.png" target="_blank" rel="noopener" class="cs-zoom"><img src="assets/img/edutech/map.png" alt="Inquiry Sandbox map screen splitting a differential equation into three pieces" loading="lazy"></a>
+      <figcaption>The final Sandbox map: one quiz question split into the three pieces a student can test.</figcaption></figure>
+    </div>
+
+    <p class="cs-kicker">Understand the problem</p>
     <h2 id="background">a. Background &amp; Pain Points</h2>
     <p>Socrative is a classroom quiz and polling tool, good at quick checks and instant grading. Our team's research showed it supports learning poorly after a wrong answer: students <q>didn't understand what they got wrong</q>, <q>weren't sure which formula to use</q>, and felt they were <q>guessing rather than thinking</q>.</p>
     <p>Complex problems make this worse. The equation <i>dy/dx + 2y = e<sup>&minus;x</sup>, y(0) = 1</i> looks like one block but has three interacting pieces: a decay term, a forcing term and a starting value. &ldquo;Incorrect&rdquo; does not say which one the student misunderstands.</p>
     <p><b>Target users:</b> students (secondary and college) who use Socrative for practice and review, especially those stuck on a multi-part problem, and the teachers who run it.</p>
 
-    <div class="cs-persona">
+    <div class="cs-card"><div class="cs-persona">
       <img src="assets/img/edutech/persona.png" alt="Persona card for Alex">
       <div>
         <h3 style="margin-top:0">Persona: Alex</h3>
@@ -67,11 +72,12 @@
           <li><b>What the Sandbox gives him:</b> a way to see what each part of the problem does, by trying it, without leaving the quiz.</li>
         </ul>
       </div>
-    </div>
+    </div></div>
 
     <h3>My challenge: component skills</h3>
     <p>The course's component-skills lectures framed the problem: break a complex task into smaller skills, practise them separately, then combine them. The ideas I used were an advance organizer showing how the pieces fit, isolating one piece at a time to limit cognitive load, bridging back to the whole task, and keeping practice short (about five minutes). A teammate's feature, the Guided Skill Builder (Component Skills 1), <i>tells</i> students prerequisite skills through lessons and worked examples. Mine lets them <i>discover</i> each piece by testing it, so the two complement each other.</p>
 
+    <p class="cs-kicker">Listen and map the space</p>
     <h2 id="research">b. UX Research</h2>
     <h3>Contextual inquiry</h3>
     <p>Our team's discovery phase started with exploring Socrative's existing features and interviewing college students about Socrative and other quiz tools (Kahoot, Quizlet Live, Anki), including what happens when they get a question wrong. We pooled what we heard, plus TA input, into one shared affinity diagram. For component skills, the limitations we named were limited guidance after incorrect answers and no skill breakdown for complex problems.</p>
@@ -86,6 +92,7 @@
     <p>Some students also said they would turn to YouTube or AI for help when stuck. I read this as a sign that the quiz gave them no good way to learn from the problem in front of them.</p>
     <p><b>Fit with the team.</b> All five features share the persona and the affinity diagram. Mine mainly answers the first two themes, like the prior-knowledge check, and connects to the others through peer discussion (shared with the Guided Skill Builder and linked to the motivation feature's social learning) and visual explanation (a tester in the inclusion study valued the graph).</p>
 
+    <p class="cs-kicker">Ground it in theory</p>
     <h2 id="inspirations">c. Design Inspirations</h2>
     <p>A quiz tool tends to transmit and test. The research showed the cost (guessing, and little support after a wrong answer), so our team grounded its features in constructivism, where learners build understanding. Each theorist fills a different gap.</p>
     <ul>
@@ -95,36 +102,39 @@
       <li><b>Component skills, Nielsen and Mayer.</b> The map is the advance organizer; each experiment isolates one piece; a mini-map and highlighted equation bridge back to the question; <i>Back to map</i> and <i>Home</i> give control; one idea per screen; status is shown with text labels, not colour alone.</li>
     </ul>
 
+    <p class="cs-kicker">Sketch it, then shape it</p>
     <h2 id="prototyping">d. Low &amp; Mid-Fidelity Prototyping</h2>
-    <h3>Low-fi: experiential hints in a coding example</h3>
-    <p>I started with a scenario where a student engages with experiential hints in a coding example, a &ldquo;Learn by Doing&rdquo; idea that breaks a question into tangible, actionable pieces. For the question <i>&ldquo;What does this loop print?&rdquo;</i> a stuck student could open <b>Try it</b> (change the number in <code>range()</code> and watch the output) or <b>Step through</b> (highlight one line at a time beside a variables table), then return to the question and rate their confidence.</p>
-    <figure>
-      <div class="cs-grid4">
-        <img src="assets/img/edutech/cd1.png" alt="Low-fi quiz question with hint box"><img src="assets/img/edutech/cd2.png" alt="Low-fi Try it hint"><img src="assets/img/edutech/cd3.png" alt="Low-fi Step through hint"><img src="assets/img/edutech/cd4.png" alt="Low-fi return to question">
-      </div>
-      <figcaption>Low-fi wireframes: question with hint box; &ldquo;Try it&rdquo;; &ldquo;Step through&rdquo;; back to the question.</figcaption>
-    </figure>
+    <h3>Low-fi: experiential hints in a coding example (hand sketch)</h3>
+    <p>I started with a scenario where a student engages with experiential hints in a coding example, a &ldquo;Learn by Doing&rdquo; idea that breaks a question into tangible, actionable pieces. For the question <i>&ldquo;What does the code print?&rdquo;</i> a stuck student could open a hint: <b>Try it!</b> (change the number in <code>range()</code>, watch the output change, and note what they noticed) or <b>Step by step</b> (walk through the code line by line with a note on what each line does). A counter then shows how many hints were used when they return to the question.</p>
+    <div class="cs-card cs-wide">
+      <figure><a href="assets/img/edutech/lowfi-sketch.jpg" target="_blank" rel="noopener" class="cs-zoom"><img src="assets/img/edutech/lowfi-sketch.jpg" alt="Hand-drawn four-panel sketch: practice question with hint button, Try it hint, step-by-step hint, and return to the question with hints used" loading="lazy"></a>
+      <figcaption>Hand-sketched low-fi: (1) practice question with a &ldquo;Need a hint?&rdquo; button; (2) Hint 1, &ldquo;Try it!&rdquo; with output and a reflection box; (3) Hint 2, line-by-line walkthrough; (4) back to the question with a hints-used counter. Click to enlarge.</figcaption></figure>
+    </div>
     <h3>Mid-fi: the maths version</h3>
+
     <p>I switched to maths so my feature would share one quiz question with the Guided Skill Builder. That changed more than the example:</p>
     <table>
       <tr><th>Low-fi (coding hints)</th><th>Mid-fi (maths Sandbox)</th><th>Why</th></tr>
       <tr><td>Separate hints opened from the question</td><td>One flow: map, predict, test, reflect</td><td>Hints felt like extra text; a connected inquiry cycle gives students a path.</td></tr>
       <tr><td>&ldquo;Step through&rdquo; the code</td><td>Map of the problem's pieces</td><td>The map is the advance organizer.</td></tr>
-      <tr><td>&ldquo;Try it&rdquo;: change a number</td><td>Slider with a live graph</td><td>A graph shows the effect of a change at a glance.</td></tr>
-      <tr><td>Confidence row</td><td>Written reflection plus peer discussion</td><td>Predict&ndash;Observe&ndash;Explain, plus social sense-making.</td></tr>
+      <tr><td>&ldquo;Try it!&rdquo;: change a number</td><td>Slider with a live graph</td><td>A graph shows the effect of a change at a glance.</td></tr>
+      <tr><td>Hints-used counter and a &ldquo;what I noticed&rdquo; box</td><td>Written reflection plus peer discussion</td><td>Predict&ndash;Observe&ndash;Explain, plus social sense-making.</td></tr>
     </table>
-    <figure>
-      <div class="cs-grid4">
-        <img src="assets/img/edutech/mi1.png" alt="Mid-fi map"><img src="assets/img/edutech/mi2.png" alt="Mid-fi predict"><img src="assets/img/edutech/mi3.png" alt="Mid-fi test"><img src="assets/img/edutech/mi4.png" alt="Mid-fi reflect">
+    <div class="cs-card cs-wide">
+      <div class="cs-steps">
+        <figure><span class="cs-step">1 &middot; Map</span><a href="assets/img/edutech/mi1.png" target="_blank" rel="noopener" class="cs-zoom"><img src="assets/img/edutech/mi1.png" alt="Mid-fi map" loading="lazy"></a></figure>
+        <figure><span class="cs-step">2 &middot; Predict</span><a href="assets/img/edutech/mi2.png" target="_blank" rel="noopener" class="cs-zoom"><img src="assets/img/edutech/mi2.png" alt="Mid-fi predict" loading="lazy"></a></figure>
+        <figure><span class="cs-step">3 &middot; Test</span><a href="assets/img/edutech/mi3.png" target="_blank" rel="noopener" class="cs-zoom"><img src="assets/img/edutech/mi3.png" alt="Mid-fi test" loading="lazy"></a></figure>
+        <figure><span class="cs-step">4 &middot; Reflect</span><a href="assets/img/edutech/mi4.png" target="_blank" rel="noopener" class="cs-zoom"><img src="assets/img/edutech/mi4.png" alt="Mid-fi reflect" loading="lazy"></a></figure>
       </div>
-      <figcaption>Mid-fi screens: map, predict, test, reflect. I also built these as a clickable slide-deck prototype. Teammates followed a similar path from storyboards to clickable mid-fi to Figma, and TA feedback pushed all of us toward Socrative's own look.</figcaption>
-    </figure>
+      <p class="cs-cap">Mid-fi screens, also built as a clickable slide-deck prototype. Teammates followed a similar path from storyboards to clickable mid-fi to Figma, and TA feedback pushed all of us toward Socrative's own look.</p>
+    </div>
 
+    <p class="cs-kicker">Test, refine, connect</p>
     <h2 id="final">e. User Testing &amp; Final Prototype</h2>
     <h3>Testing and iteration</h3>
     <p>I ran a think-aloud on the team's integrated Figma prototype (recorded as &ldquo;User 3&rdquo; in our team numbering). I only had time for one session, so these findings guide the design but do not show improved learning.</p>
-    <div class="cs-embed video"><iframe src="https://www.youtube.com/embed/ctU00ODpClM" title="Think-aloud user test of the integrated prototype" allowfullscreen></iframe></div>
-    <p style="font-size:0.85rem;color:var(--text-muted)">Think-aloud session recording. <a href="https://youtu.be/ctU00ODpClM" target="_blank" rel="noopener">Open on YouTube</a>.</p>
+    <div class="cs-card cs-wide"><div class="cs-embed video"><iframe src="https://www.youtube.com/embed/ctU00ODpClM" title="Think-aloud user test of the integrated prototype" allowfullscreen></iframe></div><p class="cs-cap">Think-aloud session recording. <a href="https://youtu.be/ctU00ODpClM" target="_blank" rel="noopener">Open on YouTube</a>.</p></div>
     <table>
       <tr><th>What I observed</th><th>What I changed</th></tr>
       <tr><td>The slider did not look usable; the participant wondered how students would know to click it.</td><td>Added the call-out <i>&ldquo;Click any point on the bar to change it&rdquo;</i> and made every point on the bar clickable.</td></tr>
@@ -135,23 +145,33 @@
 
     <h3>Final prototype</h3>
     <p>The final Sandbox is part of Socrative rather than a separate app: a launch-page tile, an &ldquo;Explore in the Inquiry Sandbox&rdquo; button on quiz questions, shared peer discussion, and a return to the original question. Moving the slider redraws the graph, and each result is compared with the dashed line for the original question.</p>
-    <figure>
-      <img src="assets/img/edutech/walkthrough.gif" alt="Animated walkthrough of the Inquiry Sandbox prototype">
-      <figcaption>Prototype walkthrough: launch page, quiz, map, predict, slider sweep, reflect, peer discussion, return.</figcaption>
-    </figure>
-    <figure>
-      <img src="assets/img/edutech/slider_states.png" alt="Forcing experiment at three slider positions">
-      <figcaption>Forcing experiment at three slider positions (a = 0, 1, 2).</figcaption>
-    </figure>
-    <div class="cs-grid2">
-      <figure><img src="assets/img/edutech/hub.png" alt="Socrative launch page with Inquiry Sandbox tile"><figcaption>Entry point 1: launch page tile.</figcaption></figure>
-      <figure><img src="assets/img/edutech/quiz.png" alt="Quiz question with an Explore in the Inquiry Sandbox button"><figcaption>Entry point 2: quiz question.</figcaption></figure>
-      <figure><img src="assets/img/edutech/peer.png" alt="Peer discussion with an Inquiry Sandbox channel"><figcaption>Peer discussion, shared with a teammate's feature.</figcaption></figure>
-      <figure><img src="assets/img/edutech/done.png" alt="Map complete screen returning to the original question"><figcaption>&ldquo;Map complete,&rdquo; returning to the original question.</figcaption></figure>
+    <div class="cs-card cs-wide cs-gif">
+      <figure><img src="assets/img/edutech/walkthrough.gif" alt="Animated walkthrough of the Inquiry Sandbox prototype">
+      <figcaption>Prototype walkthrough: launch page, quiz, map, predict, slider sweep, reflect, peer discussion, return.</figcaption></figure>
+    </div>
+    <div class="cs-card cs-wide">
+      <figure><a href="assets/img/edutech/slider_states.png" target="_blank" rel="noopener" class="cs-zoom"><img src="assets/img/edutech/slider_states.png" alt="Forcing experiment at three slider positions" loading="lazy"></a>
+      <figcaption>The forcing experiment at three slider positions (a = 0, 1, 2); each result is compared with the dashed line for the original question.</figcaption></figure>
+    </div>
+
+    <h3>Designed to connect</h3>
+    <p>The Sandbox is wired into the rest of the team's Socrative redesign, not bolted on. This is the Figma prototype view of our integrated file: the prequiz and inclusive-mode screens, the component quiz, the Guided Skill Builder, the motivation screens and the Sandbox all link to one another and back to the launch page.</p>
+    <div class="cs-card cs-wide">
+      <figure><a href="assets/img/edutech/prototype-flow.png" target="_blank" rel="noopener" class="cs-zoom"><img src="assets/img/edutech/prototype-flow.png" alt="Figma prototype flow view showing the connections between the prequiz, quiz, Guided Skill Builder, motivation screens and Inquiry Sandbox frames" loading="lazy"></a>
+      <figcaption>Figma prototype flow view of the integrated file. Click to enlarge.</figcaption></figure>
+    </div>
+    <div class="cs-card cs-wide">
+      <div class="cs-steps">
+        <figure><span class="cs-step">Entry 1 &middot; Launch page</span><a href="assets/img/edutech/hub.png" target="_blank" rel="noopener" class="cs-zoom"><img src="assets/img/edutech/hub.png" alt="Socrative launch page with Inquiry Sandbox tile" loading="lazy"></a></figure>
+        <figure><span class="cs-step">Entry 2 &middot; Quiz question</span><a href="assets/img/edutech/quiz.png" target="_blank" rel="noopener" class="cs-zoom"><img src="assets/img/edutech/quiz.png" alt="Quiz question with an Explore in the Inquiry Sandbox button" loading="lazy"></a></figure>
+        <figure><span class="cs-step">Shared &middot; Peer discussion</span><a href="assets/img/edutech/peer.png" target="_blank" rel="noopener" class="cs-zoom"><img src="assets/img/edutech/peer.png" alt="Peer discussion with an Inquiry Sandbox channel" loading="lazy"></a></figure>
+        <figure><span class="cs-step">Return &middot; Map complete</span><a href="assets/img/edutech/done.png" target="_blank" rel="noopener" class="cs-zoom"><img src="assets/img/edutech/done.png" alt="Map complete screen returning to the original question" loading="lazy"></a></figure>
+      </div>
+      <p class="cs-cap">Two ways in (launch page, quiz question), a discussion space shared with a teammate's feature, and a return to the original question.</p>
     </div>
 
     <h3>Try it yourself</h3>
-    <div class="cs-embed"><iframe src="https://embed.figma.com/proto/E5uvd4iTb3xjBtdBQ6bpBP/Full-Figma-0-Design--Copy-?page-id=0%3A1&amp;node-id=4033-4654&amp;starting-point-node-id=4033%3A4654&amp;scaling=min-zoom&amp;embed-host=share" title="Inquiry Sandbox Figma prototype" allowfullscreen></iframe></div>
+    <div class="cs-card cs-wide"><div class="cs-embed"><iframe src="https://embed.figma.com/proto/E5uvd4iTb3xjBtdBQ6bpBP/Full-Figma-0-Design--Copy-?page-id=0%3A1&amp;node-id=4033-4654&amp;starting-point-node-id=4033%3A4654&amp;scaling=min-zoom&amp;embed-host=share" title="Inquiry Sandbox Figma prototype" allowfullscreen></iframe></div></div>
     <p><a href="https://www.figma.com/proto/E5uvd4iTb3xjBtdBQ6bpBP/Full-Figma-0-Design--Copy-?page-id=0%3A1&amp;node-id=4033-4654&amp;starting-point-node-id=4033%3A4654&amp;scaling=min-zoom" target="_blank" rel="noopener">Open the prototype in a new tab</a>. Start on the launch page and choose <b>Inquiry Sandbox</b>, or open <b>Component Quiz</b> and then <b>Explore in the Inquiry Sandbox</b>. The <a href="https://www.figma.com/proto/4pDbtlfx5TLGc4MhVM8cNQ/Full-Figma-0-Design?node-id=2250-508&amp;t=gZOqJcaahljsVCKS-1&amp;starting-point-node-id=2250%3A508" target="_blank" rel="noopener">team's collective prototype</a> shows all five features together.</p>
 
     <h3>Reflection</h3>
