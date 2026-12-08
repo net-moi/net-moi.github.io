@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Inquiry Sandbox: a Socrative redesign case study (CS 4660/6460, Georgia Tech) that turns quiz questions into quick hands-on experiments, grounded in Dewey, Piaget and Vygotsky.">
+<title>Inquiry Sandbox: Educational Technology Case Study | Moeiini Reilly</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://use.typekit.net/kry0tua.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">Moeiini Reilly</a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="works.html" class="active">Works</a>
+      <a href="students.html">For Students</a>
+      <a href="reflections.html">Reflections</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap cs-body">
+
+    <div class="page-hero">
+      <h1>Inquiry Sandbox</h1>
+      <p class="cs-sub">Turning a Socrative quiz question into a quick, hands-on experiment, grounded in constructivist learning theory.</p>
+    </div>
+
+    <div class="cs-facts">
+      <div><h4>Course</h4><p>CS 4660/6460 Educational Technology Fundamentals, Georgia Tech, Fall 2026</p></div>
+      <div><h4>Team</h4><p>Team 22: Khoa Nguyen, Arya Bhanushali, Aiwei Ivy Zhang, Diya Kaimal, Moi Reilly</p></div>
+      <div><h4>My feature</h4><p>Component Skills 2 (Dewey): the Inquiry Sandbox</p></div>
+      <div><h4>Methods &amp; tools</h4><p>Interviews, affinity diagram, wireframes, clickable prototypes, think-aloud testing, Figma</p></div>
+    </div>
+    <div class="glance-pills">
+      <a class="emph" href="https://www.figma.com/proto/E5uvd4iTb3xjBtdBQ6bpBP/Full-Figma-0-Design--Copy-?page-id=0%3A1&amp;node-id=4033-4654&amp;starting-point-node-id=4033%3A4654&amp;scaling=min-zoom" target="_blank" rel="noopener">Open the Figma prototype</a>
+      <a href="#final">Watch the walkthrough</a>
+      <a href="https://www.figma.com/proto/4pDbtlfx5TLGc4MhVM8cNQ/Full-Figma-0-Design?node-id=2250-508&amp;t=gZOqJcaahljsVCKS-1&amp;starting-point-node-id=2250%3A508" target="_blank" rel="noopener">Team prototype (all five features)</a>
+    </div>
+
+    <figure>
+      <img src="assets/img/edutech/map.png" alt="Inquiry Sandbox map screen splitting a differential equation into three pieces">
+      <figcaption>The Sandbox map: one quiz question split into the three pieces a student can test.</figcaption>
+    </figure>
+
+    <h2 id="background">a. Background &amp; Pain Points</h2>
+    <p>Socrative is a classroom quiz and polling tool, good at quick checks and instant grading. Our team's research showed it supports learning poorly after a wrong answer: students <q>didn't understand what they got wrong</q>, <q>weren't sure which formula to use</q>, and felt they were <q>guessing rather than thinking</q>.</p>
+    <p>Complex problems make this worse. The equation <i>dy/dx + 2y = e<sup>&minus;x</sup>, y(0) = 1</i> looks like one block but has three interacting pieces: a decay term, a forcing term and a starting value. &ldquo;Incorrect&rdquo; does not say which one the student misunderstands.</p>
+    <p><b>Target users:</b> students (secondary and college) who use Socrative for practice and review, especially those stuck on a multi-part problem, and the teachers who run it.</p>
+
+    <div class="cs-persona">
+      <img src="assets/img/edutech/persona.png" alt="Persona card for Alex">
+      <div>
+        <h3 style="margin-top:0">Persona: Alex</h3>
+        <p>Our team persona: 20, a college student balancing classes with a part-time job; first language Mandarin Chinese.</p>
+        <ul>
+          <li><b>Goal:</b> <q>I want to actually understand the material, not just pass the quiz.</q></li>
+          <li><b>Pain points:</b> does not always know why he got a question wrong; gets frustrated when concepts get difficult; looks up examples online when stuck.</li>
+          <li><b>What the Sandbox gives him:</b> a way to see what each part of the problem does, by trying it, without leaving the quiz.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>My challenge: component skills</h3>
+    <p>The course's component-skills lectures framed the problem: break a complex task into smaller skills, practise them separately, then combine them. The ideas I used were an advance organizer showing how the pieces fit, isolating one piece at a time to limit cognitive load, bridging back to the whole task, and keeping practice short (about five minutes). A teammate's feature, the Guided Skill Builder (Component Skills 1), <i>tells</i> students prerequisite skills through lessons and worked examples. Mine lets them <i>discover</i> each piece by testing it, so the two complement each other.</p>
+
+    <h2 id="research">b. UX Research</h2>
+    <h3>Contextual inquiry</h3>
+    <p>Our team's discovery phase started with exploring Socrative's existing features and interviewing college students about Socrative and other quiz tools (Kahoot, Quizlet Live, Anki), including what happens when they get a question wrong. We pooled what we heard, plus TA input, into one shared affinity diagram. For component skills, the limitations we named were limited guidance after incorrect answers and no skill breakdown for complex problems.</p>
+    <p>My own contextual inquiry came once there was a prototype to react to: a think-aloud session on the team's integrated Figma prototype (see section e), where I watched a participant work through all five features while talking aloud.</p>
+    <h3>Affinity diagram: key findings</h3>
+    <div class="cs-quotes">
+      <div><h4>Limited learning support</h4><p>&ldquo;Didn't understand what they got wrong.&rdquo;</p><p>&ldquo;They were not sure which formula to use.&rdquo;</p><p class="note">My feature starts here.</p></div>
+      <div><h4>Surface-level learning</h4><p>&ldquo;Feels like trivia, rather than learning something.&rdquo;</p><p>&ldquo;Guessing rather than thinking.&rdquo;</p><p class="note">And here.</p></div>
+      <div><h4>Motivation and engagement</h4><p>&ldquo;Worried about how competition impacts student motivation with the leaderboard.&rdquo;</p><p class="note">Why the Sandbox has no points or rankings.</p></div>
+      <div><h4>Accessibility and inclusion</h4><p>&ldquo;For language barrier, other subjects like reading comprehension/writing would make a bigger difference.&rdquo;</p><p class="note">Why the Sandbox leans on visual explanation.</p></div>
+    </div>
+    <p>Some students also said they would turn to YouTube or AI for help when stuck. I read this as a sign that the quiz gave them no good way to learn from the problem in front of them.</p>
+    <p><b>Fit with the team.</b> All five features share the persona and the affinity diagram. Mine mainly answers the first two themes, like the prior-knowledge check, and connects to the others through peer discussion (shared with the Guided Skill Builder and linked to the motivation feature's social learning) and visual explanation (a tester in the inclusion study valued the graph).</p>
+
+    <h2 id="inspirations">c. Design Inspirations</h2>
+    <p>A quiz tool tends to transmit and test. The research showed the cost (guessing, and little support after a wrong answer), so our team grounded its features in constructivism, where learners build understanding. Each theorist fills a different gap.</p>
+    <ul>
+      <li><b>Dewey, learning by doing (primary).</b> Learners act on a problem, then reflect. The Sandbox is a short inquiry cycle: map, predict, test, reflect, discuss.</li>
+      <li><b>Piaget, Predict&ndash;Observe&ndash;Explain.</b> Students predict before touching the control. When the graph contradicts them, they adjust their thinking instead of just being told they were wrong.</li>
+      <li><b>Vygotsky (shared with the team).</b> Structured prompts and peer discussion scaffold the student, as in my teammates' features.</li>
+      <li><b>Component skills, Nielsen and Mayer.</b> The map is the advance organizer; each experiment isolates one piece; a mini-map and highlighted equation bridge back to the question; <i>Back to map</i> and <i>Home</i> give control; one idea per screen; status is shown with text labels, not colour alone.</li>
+    </ul>
+
+    <h2 id="prototyping">d. Low &amp; Mid-Fidelity Prototyping</h2>
+    <h3>Low-fi: experiential hints in a coding example</h3>
+    <p>I started with a scenario where a student engages with experiential hints in a coding example, a &ldquo;Learn by Doing&rdquo; idea that breaks a question into tangible, actionable pieces. For the question <i>&ldquo;What does this loop print?&rdquo;</i> a stuck student could open <b>Try it</b> (change the number in <code>range()</code> and watch the output) or <b>Step through</b> (highlight one line at a time beside a variables table), then return to the question and rate their confidence.</p>
+    <figure>
+      <div class="cs-grid4">
+        <img src="assets/img/edutech/cd1.png" alt="Low-fi quiz question with hint box"><img src="assets/img/edutech/cd2.png" alt="Low-fi Try it hint"><img src="assets/img/edutech/cd3.png" alt="Low-fi Step through hint"><img src="assets/img/edutech/cd4.png" alt="Low-fi return to question">
+      </div>
+      <figcaption>Low-fi wireframes: question with hint box; &ldquo;Try it&rdquo;; &ldquo;Step through&rdquo;; back to the question.</figcaption>
+    </figure>
+    <h3>Mid-fi: the maths version</h3>
+    <p>I switched to maths so my feature would share one quiz question with the Guided Skill Builder. That changed more than the example:</p>
+    <table>
+      <tr><th>Low-fi (coding hints)</th><th>Mid-fi (maths Sandbox)</th><th>Why</th></tr>
+      <tr><td>Separate hints opened from the question</td><td>One flow: map, predict, test, reflect</td><td>Hints felt like extra text; a connected inquiry cycle gives students a path.</td></tr>
+      <tr><td>&ldquo;Step through&rdquo; the code</td><td>Map of the problem's pieces</td><td>The map is the advance organizer.</td></tr>
+      <tr><td>&ldquo;Try it&rdquo;: change a number</td><td>Slider with a live graph</td><td>A graph shows the effect of a change at a glance.</td></tr>
+      <tr><td>Confidence row</td><td>Written reflection plus peer discussion</td><td>Predict&ndash;Observe&ndash;Explain, plus social sense-making.</td></tr>
+    </table>
+    <figure>
+      <div class="cs-grid4">
+        <img src="assets/img/edutech/mi1.png" alt="Mid-fi map"><img src="assets/img/edutech/mi2.png" alt="Mid-fi predict"><img src="assets/img/edutech/mi3.png" alt="Mid-fi test"><img src="assets/img/edutech/mi4.png" alt="Mid-fi reflect">
+      </div>
+      <figcaption>Mid-fi screens: map, predict, test, reflect. I also built these as a clickable slide-deck prototype. Teammates followed a similar path from storyboards to clickable mid-fi to Figma, and TA feedback pushed all of us toward Socrative's own look.</figcaption>
+    </figure>
+
+    <h2 id="final">e. User Testing &amp; Final Prototype</h2>
+    <h3>Testing and iteration</h3>
+    <p>I ran a think-aloud on the team's integrated Figma prototype (recorded as &ldquo;User 3&rdquo; in our team numbering). I only had time for one session, so these findings guide the design but do not show improved learning.</p>
+    <div class="cs-embed video"><iframe src="https://www.youtube.com/embed/ctU00ODpClM" title="Think-aloud user test of the integrated prototype" allowfullscreen></iframe></div>
+    <p style="font-size:0.85rem;color:var(--text-muted)">Think-aloud session recording. <a href="https://youtu.be/ctU00ODpClM" target="_blank" rel="noopener">Open on YouTube</a>.</p>
+    <table>
+      <tr><th>What I observed</th><th>What I changed</th></tr>
+      <tr><td>The slider did not look usable; the participant wondered how students would know to click it.</td><td>Added the call-out <i>&ldquo;Click any point on the bar to change it&rdquo;</i> and made every point on the bar clickable.</td></tr>
+      <tr><td>Separated pieces were hard to relate back; they wanted examples that <q>relate back to the original</q>.</td><td>Added a mini-map and a highlighted equation row on every experiment screen.</td></tr>
+      <tr><td>The features felt disconnected; only some pieces could be tested.</td><td>Added the forcing-term experiment and linked the Sandbox to the launch page, quiz and peer discussion.</td></tr>
+    </table>
+    <p>Teammates' testing agreed with several of these points: match Socrative's look, keep a way back or home, show progress, use visual explanation. It also left things for me to do next: add a confidence rating to the prediction (the TAs asked how the system tells knowledge gaps from misconceptions), bilingual labels and term reminders, and test with teachers.</p>
+
+    <h3>Final prototype</h3>
+    <p>The final Sandbox is part of Socrative rather than a separate app: a launch-page tile, an &ldquo;Explore in the Inquiry Sandbox&rdquo; button on quiz questions, shared peer discussion, and a return to the original question. Moving the slider redraws the graph, and each result is compared with the dashed line for the original question.</p>
+    <figure>
+      <img src="assets/img/edutech/walkthrough.gif" alt="Animated walkthrough of the Inquiry Sandbox prototype">
+      <figcaption>Prototype walkthrough: launch page, quiz, map, predict, slider sweep, reflect, peer discussion, return.</figcaption>
+    </figure>
+    <figure>
+      <img src="assets/img/edutech/slider_states.png" alt="Forcing experiment at three slider positions">
+      <figcaption>Forcing experiment at three slider positions (a = 0, 1, 2).</figcaption>
+    </figure>
+    <div class="cs-grid2">
+      <figure><img src="assets/img/edutech/hub.png" alt="Socrative launch page with Inquiry Sandbox tile"><figcaption>Entry point 1: launch page tile.</figcaption></figure>
+      <figure><img src="assets/img/edutech/quiz.png" alt="Quiz question with an Explore in the Inquiry Sandbox button"><figcaption>Entry point 2: quiz question.</figcaption></figure>
+      <figure><img src="assets/img/edutech/peer.png" alt="Peer discussion with an Inquiry Sandbox channel"><figcaption>Peer discussion, shared with a teammate's feature.</figcaption></figure>
+      <figure><img src="assets/img/edutech/done.png" alt="Map complete screen returning to the original question"><figcaption>&ldquo;Map complete,&rdquo; returning to the original question.</figcaption></figure>
+    </div>
+
+    <h3>Try it yourself</h3>
+    <div class="cs-embed"><iframe src="https://embed.figma.com/proto/E5uvd4iTb3xjBtdBQ6bpBP/Full-Figma-0-Design--Copy-?page-id=0%3A1&amp;node-id=4033-4654&amp;starting-point-node-id=4033%3A4654&amp;scaling=min-zoom&amp;embed-host=share" title="Inquiry Sandbox Figma prototype" allowfullscreen></iframe></div>
+    <p><a href="https://www.figma.com/proto/E5uvd4iTb3xjBtdBQ6bpBP/Full-Figma-0-Design--Copy-?page-id=0%3A1&amp;node-id=4033-4654&amp;starting-point-node-id=4033%3A4654&amp;scaling=min-zoom" target="_blank" rel="noopener">Open the prototype in a new tab</a>. Start on the launch page and choose <b>Inquiry Sandbox</b>, or open <b>Component Quiz</b> and then <b>Explore in the Inquiry Sandbox</b>. The <a href="https://www.figma.com/proto/4pDbtlfx5TLGc4MhVM8cNQ/Full-Figma-0-Design?node-id=2250-508&amp;t=gZOqJcaahljsVCKS-1&amp;starting-point-node-id=2250%3A508" target="_blank" rel="noopener">team's collective prototype</a> shows all five features together.</p>
+
+    <h3>Reflection</h3>
+    <p>Both component-skills features are constructivist: they assume students <i>build</i> understanding instead of receiving it. The Guided Skill Builder scaffolds a stuck student in Vygotsky's zone of proximal development; the Sandbox lets them discover through Dewey's cycle of doing and reflecting and Piaget's prediction and conflict. I had never used Socrative, but I carried a largely positive memory of Socratic discussion in high school, and the Sandbox reflects it by asking students to predict and explain before telling them anything. I valued the assignment's purpose: pick a real application, assess what it can do, then target specific features that improve it. That mirrors real work for designers, technologists and educators.</p>
+    <p><b>Learned:</b> interactive controls need explicit affordances in prototypes, and the whole problem should stay visible while a student tests one piece. <b>Next:</b> a coded, draggable slider; more user tests; progress tracking; a teacher view; and teacher-chosen experiments.</p>
+
+    <p style="margin-top: 32px;">
+      <a href="works.html">&larr; Back to Works</a>
+    </p>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div>&copy; 2026 Moeiini Reilly</div>
+  <div>last updated 08DEC26</div>
+  <div class="footer-links">
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+
+</body>
+</html>

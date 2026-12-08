@@ -219,3 +219,45 @@ h2:first-of-type { margin-top: 32px; }
 }
 .site-footer a { color: var(--text-muted); }
 .site-footer a:hover { color: var(--accent); }
+
+/* ---------- Case study pages (edutech.html) ---------- */
+.cs-sub { font-size: 1.15rem; color: var(--text-muted); max-width: 760px; margin: 10px 0 0; }
+.cs-facts {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px;
+  border: 1px solid var(--border); border-radius: 10px; background: var(--surface);
+  padding: 20px 24px; margin: 28px 0 22px; font-size: 0.92rem;
+}
+.cs-facts h4 {
+  font-family: var(--font-sans); font-size: 0.72rem; text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--text-muted); font-weight: 600; margin: 0 0 4px;
+}
+.cs-facts p { margin: 0; line-height: 1.5; }
+.cs-body h2 { font-size: 1.6rem; margin: 56px 0 6px; padding-top: 28px; border-top: 1px dotted var(--border); }
+.cs-body h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.2rem; margin: 28px 0 8px; }
+.cs-body p, .cs-body li { font-size: 1.02rem; line-height: 1.75; }
+.cs-body p, .cs-body ul, .cs-body ol { max-width: 760px; }
+.cs-body ul, .cs-body ol { padding-left: 22px; }
+.cs-body li { margin-bottom: 6px; }
+.cs-body figure { margin: 24px 0; }
+.cs-body figure img { width: 100%; height: auto; display: block; border: 1px solid var(--border); border-radius: 4px; }
+.cs-body figcaption { font-size: 0.85rem; color: var(--text-muted); margin-top: 8px; }
+.cs-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.cs-grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.cs-quotes { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 18px 0; }
+.cs-quotes div { border: 1px solid var(--border); border-radius: 10px; padding: 16px 20px; background: var(--bg); }
+.cs-quotes h4 { font-family: var(--font-sans); margin: 0 0 8px; font-size: 0.95rem; color: var(--accent); }
+.cs-quotes p { font-size: 0.95rem; margin: 0 0 8px; font-style: italic; }
+.cs-quotes p.note { font-style: normal; color: var(--text-muted); margin: 0; }
+.cs-persona { display: grid; grid-template-columns: 1fr 1.2fr; gap: 28px; align-items: start; margin: 20px 0; }
+.cs-persona img { width: 100%; border: 1px solid var(--border); border-radius: 4px; }
+.cs-body table { border-collapse: collapse; width: 100%; font-size: 0.93rem; margin: 18px 0; }
+.cs-body th, .cs-body td { border: 1px solid var(--border); padding: 9px 12px; text-align: left; vertical-align: top; line-height: 1.55; }
+.cs-body th { background: var(--surface); color: var(--accent); font-weight: 600; }
+.cs-embed { position: relative; width: 100%; aspect-ratio: 16 / 10; border: 1px solid var(--border); border-radius: 4px; overflow: hidden; }
+.cs-embed.video { aspect-ratio: 16 / 9; }
+.cs-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.cs-body .glance-pills { margin: 8px 0 24px; }
+@media (max-width: 760px) {
+  .cs-facts, .cs-grid2, .cs-quotes, .cs-persona { grid-template-columns: 1fr; }
+  .cs-grid4 { grid-template-columns: 1fr 1fr; }
+}
